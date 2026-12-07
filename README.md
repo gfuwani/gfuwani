@@ -56,13 +56,13 @@ Wenzhou University, Wenzhou, China
 
 I believe in the power of **Computer Science** to solve real-world problems. While I have a strong interest in **Artificial Intelligence and Machine Learning**, I maintain a broad view of technology — including software engineering, IT support, and cybersecurity fundamentals.
 
-- **Always Learning:** I actively follow new technologies, tools, frameworks, and industry practices.
-- **Problem Solving:** I enjoy diagnosing issues, understanding root causes, and building practical solutions.
-- **Impactful Work:** I aim to contribute to projects that use technology in useful, reliable, and responsible ways.
+**Always Learning:** I actively follow new technologies, tools, frameworks, and industry practices.
+**Problem Solving:** I enjoy diagnosing issues, understanding root causes, and building practical solutions.
+**Impactful Work:** I aim to contribute to projects that use technology in useful, reliable, and responsible ways.
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 📫 Connect with Me
 
-- **LinkedIn:** [Your LinkedIn Profile Link]
-- **Email:** [Your Email Address]
+**LinkedIn:** www.linkedin.com/in/godknows-fuwani-37752614a
+**Email:** []

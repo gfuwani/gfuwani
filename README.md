@@ -13,7 +13,7 @@ I enjoy solving problems across the stack, from writing clean code and building 
 **Bachelor of Science in Computer Science and Artificial Intelligence**  
 *Wenzhou University, Wenzhou, China*
 
-- **Relevant Coursework:** Data Mining Technology, Machine Learning, Python Programming, Advanced Algorithms, Linear Algebra, Mobile Application Development, Software Engineering, Data Structures and Algorithms, Software Testing Techniques, IT Project Management, Engineering Mathematics, Data Communications and Computer Networks, Operating Systems, Principles of Database and Applications, Object-Oriented Programming in Java, Web Application Development, UML and Software Modeling, Multimedia Technologies, Basic Computer Applications, and more — 45+ courses completed in total.
+- **Relevant Coursework:** Data Mining Technology, Machine Learning, Python Programming, Advanced Algorithms, Linear Algebra, Mobile Application Development, Software Engineering, Data Structures and Algorithms, Software Testing Techniques, IT Project Management, Engineering Mathematics, Data Communications and Computer Networks, Operating Systems, Principles of Database and Applications, Object-Oriented Programming in Java, Web Application Development, UML and Software Modeling, Multimedia Technologies, Basic Computer Applications, and more (45+ courses completed in total).
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------
 

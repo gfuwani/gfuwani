@@ -22,6 +22,10 @@ I enjoy solving problems across the stack, from writing clean code and building 
 **Programming Languages**
 - **Python** — Proficient
 - **Java** — Proficient
+- **Kotlin** — Proficient
+- **Javascript** — Proficient
+- **HTML/CSS** — Proficient
+- **SQL** — Proficient
 
 **Artificial Intelligence & Machine Learning**
 - Experience with **TensorFlow** and **scikit-learn** for developing predictive models

@@ -1,21 +1,23 @@
-👋 Hi, I am Godknows 
+# 👋 Hi, I'm Godknows Fuwani
+
+**Computer Science & Artificial Intelligence Graduate**
 
 I am a detail-oriented and motivated developer with a degree in Computer Science and Artificial Intelligence. My background combines strong computer science fundamentals, practical software development, AI/ML experience, and hands-on IT troubleshooting skills.
 
-I enjoy solving problems across the stack, from writing clean code and building predictive models to diagnosing computer issues and following security best practices. I am committed to continuous learning and keeping up with new and emerging technologies.
+I enjoy solving problems across the stack — from writing clean code and building predictive models to diagnosing computer issues and following security best practices. I am committed to continuous learning and keeping up with new and emerging technologies.
 
-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+---
 
-🎓 Education
+### 🎓 Education
 
 **Bachelor of Science in Computer Science and Artificial Intelligence**  
-Wenzhou University, Wenzhou, China
+*[Your University Name], [City], China*
 
 - **Relevant Coursework:** Data Mining Technology, Machine Learning, Python Programming, Advanced Algorithms, Linear Algebra, Mobile Application Development, Software Engineering, Data Structures and Algorithms, Software Testing Techniques, IT Project Management, Engineering Mathematics, Data Communications and Computer Networks, Operating Systems, Principles of Database and Applications, Object-Oriented Programming in Java, Web Application Development, UML and Software Modeling, Multimedia Technologies, Basic Computer Applications, and more — 45+ courses completed in total.
 
-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+---
 
-🛠️ Technical Skills
+### 🛠️ Technical Skills
 
 **Programming Languages**
 - **Python** — Proficient
@@ -50,19 +52,19 @@ Wenzhou University, Wenzhou, China
 - Adept at presenting complex technical concepts clearly
 - Strong documentation and problem-solving mindset
 
-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+---
 
-🚀 Interests & Mindset
+### 🚀 Interests & Mindset
 
 I believe in the power of **Computer Science** to solve real-world problems. While I have a strong interest in **Artificial Intelligence and Machine Learning**, I maintain a broad view of technology — including software engineering, IT support, and cybersecurity fundamentals.
 
-**Always Learning:** I actively follow new technologies, tools, frameworks, and industry practices.
-**Problem Solving:** I enjoy diagnosing issues, understanding root causes, and building practical solutions.
-**Impactful Work:** I aim to contribute to projects that use technology in useful, reliable, and responsible ways.
+- **Always Learning:** I actively follow new technologies, tools, frameworks, and industry practices.
+- **Problem Solving:** I enjoy diagnosing issues, understanding root causes, and building practical solutions.
+- **Impactful Work:** I aim to contribute to projects that use technology in useful, reliable, and responsible ways.
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+---
 
-📫 Connect with Me
+### 📫 Connect with Me
 
-**LinkedIn:** www.linkedin.com/in/godknows-fuwani-37752614a
-**Email:** []
+- **LinkedIn:** [Your LinkedIn Profile Link]
+- **Email:** [Your Email Address]

@@ -1,21 +1,21 @@
 # 👋 Hi, I'm Godknows Fuwani
 
-**Computer Science & Artificial Intelligence Graduate**
+**Software Engineer / Developer**
 
 I am a detail-oriented and motivated developer with a degree in Computer Science and Artificial Intelligence. My background combines strong computer science fundamentals, practical software development, AI/ML experience, and hands-on IT troubleshooting skills.
 
-I enjoy solving problems across the stack — from writing clean code and building predictive models to diagnosing computer issues and following security best practices. I am committed to continuous learning and keeping up with new and emerging technologies.
+I enjoy solving problems across the stack, from writing clean code and building predictive models to diagnosing computer issues and following security best practices. I am committed to continuous learning and keeping up with new and emerging technologies.
 
----
+------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### 🎓 Education
 
 **Bachelor of Science in Computer Science and Artificial Intelligence**  
-*[Your University Name], [City], China*
+*Wenzhou University, Wenzhou, China*
 
 - **Relevant Coursework:** Data Mining Technology, Machine Learning, Python Programming, Advanced Algorithms, Linear Algebra, Mobile Application Development, Software Engineering, Data Structures and Algorithms, Software Testing Techniques, IT Project Management, Engineering Mathematics, Data Communications and Computer Networks, Operating Systems, Principles of Database and Applications, Object-Oriented Programming in Java, Web Application Development, UML and Software Modeling, Multimedia Technologies, Basic Computer Applications, and more — 45+ courses completed in total.
 
----
+------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### 🛠️ Technical Skills
 
@@ -52,7 +52,7 @@ I enjoy solving problems across the stack — from writing clean code and buildi
 - Adept at presenting complex technical concepts clearly
 - Strong documentation and problem-solving mindset
 
----
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### 🚀 Interests & Mindset
 
@@ -62,9 +62,9 @@ I believe in the power of **Computer Science** to solve real-world problems. Whi
 - **Problem Solving:** I enjoy diagnosing issues, understanding root causes, and building practical solutions.
 - **Impactful Work:** I aim to contribute to projects that use technology in useful, reliable, and responsible ways.
 
----
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### 📫 Connect with Me
 
-- **LinkedIn:** [Your LinkedIn Profile Link]
-- **Email:** [Your Email Address]
+- **LinkedIn:** www.linkedin.com/in/godknows-fuwani-37752614a
+- **Email:** []
